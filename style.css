@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* основонй фон  */
+html {
+  font-size: 62.5%;
+  background-color: #DBB1BC;
+}
+
+body {
+  background: linear-gradient(135deg, #f5e0ee, #d5aecb);
+  font-family: "Poppins", serif;
+  color: #4a4a4a;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* окошко */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.img {
+  width: auto;
+  height: 28rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.img:hover {
+  transform: scale(1.03);
+}
+
+/* шрифт */
+.title {
+  font-size: 3.6rem;
+  font-weight: 600;
+  color: #7B0D1E;
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 1.6rem 3rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.btn-yes {
+  background-color: #26953c;
+  color: white;
+}
+
+.btn-no {
+  background-color: rgb(166, 37, 82);
+  color: white;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Модальное окно */
+.modal {
+  display: none; /* Скрыто по умолчанию */
+  position: fixed; /* Фиксированное положение */
+  z-index: 1; /* Сидит поверх других элементов */
+  left: 0;
+  top: 0;
+  width: 100%; /* Полный экран */
+  height: 100%; /* Полный экран */
+  overflow: auto; /* Прокрутка, если контент выходит за пределы */
+  background-color: rgba(0,0,0,0.4); /* Полупрозрачный фон */
+}
+
+/* Содержание модального окна */
+.modal-content {
+  background-color: #fefefe;
+  margin: 10% auto; /* 15% от верха и центрировано */
+  padding: 20px;
+  border: 1px solid #888;
+  width: 75%; /* Могут быть от 600px до 700px */
+}
+
+/* Кнопка закрытия */
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Убираем подчеркивание у ссылок */
+a {
+  text-decoration: none;
+}
+
+/* Письмо с признанием в любви */
+.love-message {
+  font-size: 2.4rem;
+  font-weight: 400;
+  color: #7B0D1E;
+  margin-top: 1rem;
+}
+
+/* Адаптивный дизайн для мобильных устройств */
+@media (max-width: 768px) {
+  .container {
+    padding: 2rem;
+  }
+
+  .img {
+    height: 20rem;
+  }
+
+  .title {
+    font-size: 2.4rem;
+  }
+
+  .btn {
+    padding: 1.2rem 2rem;
+    font-size: 1.6rem;
+  }
+
+  .modal-content {
+    width: 90%;
+    margin: 5% auto;
+  }
+
+  .love-message {
+    font-size: 2rem;
+  }
+}
